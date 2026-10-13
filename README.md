@@ -19,7 +19,7 @@
 [alan](https://github.com/xde3vin) [zhenya](https://github.com/ZzhenyaA777) [mori](https://github.com/beauty-clown) [mars](https://github.com/zomsua) [lee](https://github.com/ultimateyearner) [calcifer & xeno](https://github.com/Calcifer204) [mac](https://github.com/madnessprojectnexus) [zack](https://github.com/zackingaround) [vin](https://github.com/myshghoul)
 
 ![divider](https://files.catbox.moe/iqqcun.png) 
-    
+    gotta redo straw, ata, and change rentry to another pastebin site
   [guns.lol](https://guns.lol/virtusimperium) [rentry](https://rentry.co/justcaine) [straw](https://virtusimperium.straw.page) [graphics](https://fluffle.cc/madnessresources) [ata](https://rejectedmeistro.atabook.org/) [Artfight](https://artfight.net/~virtusimperium) [rentry 2](https://www.kartiss.com/virtusimperium)
 
 ![divider](https://files.catbox.moe/iqqcun.png) 
