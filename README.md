@@ -18,14 +18,16 @@
 
 [alan](https://github.com/xde3vin) [zhenya](https://github.com/ZzhenyaA777) [mori](https://github.com/beauty-clown) [mars](https://github.com/zomsua) [lee](https://github.com/ultimateyearner) [calcifer & xeno](https://github.com/Calcifer204) [mac](https://github.com/madnessprojectnexus) [zack](https://github.com/zackingaround) [vin](https://github.com/myshghoul)
 
-![divider](https://files.catbox.moe/iqqcun.png) 
+
   ata remade |  gotta redo straw, and change rentry to another pastebin site
   [guns.lol](https://guns.lol/virtusimperium) [rentry](https://rentry.co/justcaine) [straw](https://virtusimperium.straw.page) [graphics](https://fluffle.cc/madnessresources) [ata](https://virtusimperium.atabook.org/) [Artfight](https://artfight.net/~virtusimperium) [rentry 2](https://www.kartiss.com/virtusimperium)
 
-![divider](https://files.catbox.moe/iqqcun.png) 
+
 
 <p align="center"> mentioned in
 
 [@pt-of-awesomeness](https://github.com/pt-of-awesomeness) as mequot
 [@pt-everypony](https://github.com/pt-of-awesomeness) as pt's tricky! and as vox's yume
+
+![divider](https://files.catbox.moe/iqqcun.png) 
 
