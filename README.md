@@ -16,7 +16,7 @@
 
 <p align="center"> ᴍʏ ʟᴏᴠᴇʟʏ ꜰʀɪᴇɴᴅꜱ
 
-[alan](https://github.com/xde3vin) [zhenya](https://github.com/ZzhenyaA777) [mori](https://github.com/beauty-clown) [mars](https://github.com/zomsua) [lee](https://github.com/ultimateyearner) [calcifer & xeno](https://github.com/Calcifer204) [zack](https://github.com/zackingaround) [vin](https://github.com/myshghoul)
+[alan](https://github.com/xde3vin) [zhenya](https://github.com/ZzhenyaA777) [mori](https://github.com/beauty-clown) [mars](https://github.com/zomsua) [lee](https://github.com/ultimateyearner) [calcifer & xeno](https://github.com/Calcifer204) [zack](https://github.com/zackingaround) 
 
 
   ata remade |  gotta redo straw, and change rentry to another pastebin site
