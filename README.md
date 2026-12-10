@@ -16,6 +16,8 @@
 
 <p align="center"> ᴍʏ ʟᴏᴠᴇʟʏ ꜰʀɪᴇɴᴅꜱ
 
+<p align="center"> even if im not as active or we talk less i still fw yall gang 
+  
 [alan](https://github.com/xde3vin) [zhenya](https://github.com/ZzhenyaA777) [mori](https://github.com/beauty-clown) [mars](https://github.com/zomsua) [lee](https://github.com/ultimateyearner) [calcifer & xeno](https://github.com/Calcifer204) [zack](https://github.com/zackingaround) 
 
 
